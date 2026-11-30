@@ -47,6 +47,14 @@ pwsh references/scripts/workflow.ps1 -WorkspacePath <workspace-path>
 # macOS/Linux: bash references/scripts/workflow.sh --workspace-path <workspace-path>
 ```
 
+On Windows machines set to the `AllSigned` execution policy, the installed
+script is not Authenticode-signed and `pwsh` refuses to run it. Keep the
+machine policy unchanged and allow scripts for this invocation only:
+
+```bash
+pwsh -ExecutionPolicy Bypass -File references/scripts/workflow.ps1 -WorkspacePath <workspace-path>
+```
+
 Each run prints the next action and the value to pass next. Perform the action, then re-run with that value (`-CompletedStep <value>` for pwsh, `--completed-step <value>` for bash). Repeat until it reports the azure-validate workflow is complete.
 
 Read [references/recipes/README.md](references/recipes/README.md) and apply its Node.js runtime check for **every recipe** before provisioning or deployment. The steps also reference [role checks](references/role-verification.md).
