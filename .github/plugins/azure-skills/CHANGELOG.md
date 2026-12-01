@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.139
+
+- fix: represent unknown native-module evidence as null in app-onboard-prereq ([#3575](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3575))
+
+## 1.2.138
+
+- feat: expand azure-ai offline preflights for Speech, Translator, Language, Vision, Face, and API retirements ([#3581](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3581))
+
 ## 1.2.137
 
 - fix: smoke-test Foundry agents when inference access is unknown ([#3584](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3584))
