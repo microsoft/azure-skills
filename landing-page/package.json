@@ -17,7 +17,7 @@
     "@types/node": "^25.6.2",
     "astro": "^7.4.7",
     "astro-expressive-code": "^0.44.1",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "autoprefixer": "^10.5.0",
     "gray-matter": "^4.0.3",
     "postcss": "^8.5.15",
