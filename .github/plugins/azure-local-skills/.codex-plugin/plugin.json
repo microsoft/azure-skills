@@ -1,0 +1,48 @@
+{
+  "name": "azure-local-skills",
+  "version": "1.0.31",
+  "description": "Azure Local skills covering standard deployments (Azure Stack HCI, 1-16 node hyperconverged, rack-aware clusters) and multi-rack (rack scale) deployments built on Network Fabric Controller, Cluster Manager, and managed network fabric.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "azure-local",
+    "azure-stack-hci",
+    "hybrid",
+    "arc",
+    "multi-rack",
+    "network-fabric"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Local Skills",
+    "shortDescription": "Azure Local / Stack HCI standard and multi-rack deployments.",
+    "longDescription": "Azure Local skills covering standard deployments (Azure Stack HCI, 1-16 node hyperconverged, rack-aware clusters) and multi-rack (rack scale) deployments built on Network Fabric Controller, Cluster Manager, and managed network fabric.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP"
+    ],
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Plan a standard Azure Local (Azure Stack HCI) deployment.",
+      "What's different about a multi-rack Azure Local deployment?",
+      "Help me troubleshoot this Azure Local cluster."
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

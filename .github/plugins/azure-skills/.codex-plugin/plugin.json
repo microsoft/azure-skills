@@ -1,0 +1,49 @@
+{
+  "name": "azure",
+  "version": "1.2.139",
+  "description": "Microsoft Azure MCP and Skills integration for cloud resource management, deployments, and Azure services. Manage your Azure infrastructure, monitor applications, and deploy resources directly from your development environment.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/azure-skills",
+  "repository": "https://github.com/microsoft/azure-skills",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "cloud",
+    "infrastructure",
+    "deployment",
+    "microsoft",
+    "devops",
+    "foundry",
+    "diagnostics"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure",
+    "shortDescription": "Azure MCP tools and skills for cloud work from your coding agent.",
+    "longDescription": "Microsoft Azure MCP and skills for cloud resource management, deployments, diagnostics, Foundry, and day-to-day Azure operations. Bundles curated Azure skills with the Azure MCP Server so compatible coding agents can plan, validate, and execute real Azure workflows instead of giving generic cloud advice.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP"
+    ],
+    "websiteURL": "https://microsoft.github.io/azure-skills/",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Prepare this app for Azure.",
+      "List my Azure storage accounts.",
+      "Deploy this project to Azure Container Apps."
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

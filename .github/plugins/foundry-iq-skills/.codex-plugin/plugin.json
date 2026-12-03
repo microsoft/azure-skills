@@ -1,0 +1,56 @@
+{
+  "name": "foundry-iq-skills",
+  "version": "0.3.3",
+  "description": "Diagnose Foundry IQ and Azure AI Search access and ingestion issues, and configure Azure AI Search and Foundry IQ with source-aware security and verified API guidance. Build and query entity graphs, topic graphs and ontologies over your documents.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "azure-ai-search",
+    "foundry-iq",
+    "search",
+    "retrieval",
+    "rag",
+    "knowledge-graph",
+    "entity",
+    "grounding",
+    "topic-graph",
+    "ontology",
+    "entity-graph",
+    "graphrag",
+    "owl",
+    "ontology-validation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Foundry IQ Skills",
+    "shortDescription": "Foundry IQ / Azure AI Search diagnosis, security, and graphs.",
+    "longDescription": "Diagnose Foundry IQ and Azure AI Search access and ingestion issues, and configure Azure AI Search and Foundry IQ with source-aware security and verified API guidance. Build and query entity graphs, topic graphs, and ontologies over your documents.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP"
+    ],
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Why are new documents missing from my Azure AI Search index?",
+      "Build a graph from the documents in my local folder.",
+      "How can I combine keyword and vector search?"
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

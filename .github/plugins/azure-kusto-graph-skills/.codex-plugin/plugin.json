@@ -1,0 +1,47 @@
+{
+  "name": "azure-kusto-graph-skills",
+  "version": "1.0.42",
+  "description": "Kusto graph analysis, IRQL security hunting pipelines, and graph visualization skills for Azure Data Explorer.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "kusto",
+    "graph",
+    "irql",
+    "security",
+    "kql"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Kusto Graph Skills",
+    "shortDescription": "Kusto graph analysis, IRQL hunting, and graph visualization.",
+    "longDescription": "Kusto graph analysis, IRQL security hunting pipelines, and graph visualization skills for Azure Data Explorer. Build and query graphs with KQL graph operators and run security hunting workflows against your clusters.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP"
+    ],
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Help me build a Kusto graph query for this dataset.",
+      "Run an IRQL security hunting pipeline against my cluster.",
+      "Visualize this Kusto graph."
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

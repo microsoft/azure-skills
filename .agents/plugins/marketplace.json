@@ -1,0 +1,104 @@
+{
+  "name": "azure-skills",
+  "interface": {
+    "displayName": "Azure Skills"
+  },
+  "plugins": [
+    {
+      "name": "azure",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-kusto-graph-skills",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-kusto-graph-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-local-skills",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-local-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "foundry-iq-skills",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/foundry-iq-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-cost",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-cost"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aks-skills",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/aks-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-advisor",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-advisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-observability",
+      "source": {
+        "source": "local",
+        "path": "./.github/plugins/azure-observability"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

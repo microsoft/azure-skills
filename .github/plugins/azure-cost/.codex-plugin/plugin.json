@@ -1,0 +1,49 @@
+{
+  "name": "azure-cost",
+  "version": "1.0.26",
+  "description": "Azure cost analysis, estimation, optimization, and governance workflows backed by Azure Resource Manager MCP.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "cost-management",
+    "analysis",
+    "estimation",
+    "optimization",
+    "budgets",
+    "governance",
+    "commitments"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Cost",
+    "shortDescription": "Cost analysis, estimation, optimization, and governance for Azure.",
+    "longDescription": "Azure cost analysis, estimation, optimization, and governance skills backed by the Azure Resource Manager MCP server. Covers cost query and investigation, forecasting and pricing estimates, optimization and commitment analysis, plus budgets and governance.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP"
+    ],
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Find cost savings across my Azure subscription.",
+      "Estimate the cost of this architecture.",
+      "Review my Azure budgets and commitments."
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}
