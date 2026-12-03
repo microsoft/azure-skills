@@ -14,7 +14,8 @@
         "name": "Microsoft",
         "url": "https://www.microsoft.com"
       },
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "azure-kusto-graph-skills",
@@ -25,7 +26,8 @@
         "name": "Microsoft",
         "url": "https://www.microsoft.com"
       },
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "azure-local-skills",
@@ -36,7 +38,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "foundry-iq-skills",
@@ -47,7 +50,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "azure-cost",
@@ -58,7 +62,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "aks-skills",
@@ -69,7 +74,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "azure-advisor",
@@ -80,7 +86,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     },
     {
       "name": "azure-observability",
@@ -91,7 +98,8 @@
         "url": "https://www.microsoft.com"
       },
       "homepage": "https://github.com/microsoft/azure-skills",
-      "repository": "https://github.com/microsoft/github-copilot-for-azure"
+      "repository": "https://github.com/microsoft/github-copilot-for-azure",
+      "category": "productivity"
     }
   ]
 }

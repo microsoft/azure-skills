@@ -1,0 +1,34 @@
+{
+  "name": "azure-cost",
+  "version": "1.0.26",
+  "description": "Azure cost analysis, estimation, optimization, and governance workflows backed by Azure Resource Manager MCP.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "cost-management",
+    "analysis",
+    "estimation",
+    "optimization",
+    "budgets",
+    "governance",
+    "commitments"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Cost",
+    "shortDescription": "Cost analysis, estimation, optimization, and governance for Azure.",
+    "longDescription": "Azure cost analysis, estimation, optimization, and governance skills backed by the Azure Resource Manager MCP server. Covers cost query and investigation, forecasting and pricing estimates, optimization and commitment analysis, plus budgets and governance.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

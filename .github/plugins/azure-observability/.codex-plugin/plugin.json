@@ -1,0 +1,30 @@
+{
+  "name": "azure-observability",
+  "version": "1.0.3",
+  "description": "Guide read-only Azure web/API and Foundry-agent troubleshooting, approved fixes, and evidence-based recovery validation.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "observability",
+    "troubleshooting",
+    "monitor",
+    "foundry"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Observability",
+    "shortDescription": "Read-only Azure web/API and Foundry-agent troubleshooting.",
+    "longDescription": "Guide read-only Azure web/API and Foundry-agent troubleshooting from symptom to evidence, approved fixes, and recovery validation. Follows detect, investigate, remediate, and validate without requiring you to assemble an observability toolbox first.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "logo": "./assets/azure-logo.png"
+  }
+}

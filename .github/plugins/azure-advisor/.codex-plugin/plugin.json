@@ -1,0 +1,31 @@
+{
+  "name": "azure-advisor",
+  "version": "1.0.18",
+  "description": "Azure Advisor recommendations, service-retirement impact, and customer-ready remediation guidance.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "cloud",
+    "advisor",
+    "recommendations",
+    "remediation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Azure Advisor",
+    "shortDescription": "Advisor recommendations, retirements, and remediation guidance.",
+    "longDescription": "Use Azure Advisor recommendations to understand optimization opportunities, identify resources affected by service retirements, and generate customer-ready remediation guidance with cost-optimization and actionability workflows.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "logo": "./assets/azure-logo.png"
+  },
+  "mcpServers": "./mcp.json"
+}

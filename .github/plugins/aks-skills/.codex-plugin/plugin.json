@@ -1,0 +1,33 @@
+{
+  "name": "aks-skills",
+  "version": "1.0.20",
+  "description": "AKS operational skills for troubleshooting, advanced cost-efficiency analysis, known issues, GPU inference, and packet capture.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/github-copilot-for-azure",
+  "repository": "https://github.com/microsoft/GitHub-Copilot-for-Azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "aks",
+    "kubernetes",
+    "cost-optimization",
+    "troubleshooting",
+    "known-issues",
+    "gpu-inference",
+    "packet-capture"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AKS Skills",
+    "shortDescription": "AKS troubleshooting, cost, GPU inference, and packet capture skills.",
+    "longDescription": "Optional Azure Kubernetes Service operational skills for live incident diagnosis, advanced cost-efficiency analysis, known-issue matching, GPU inference troubleshooting, and packet capture. Install alongside the base Azure plugin when you operate AKS clusters.",
+    "developerName": "Microsoft",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/microsoft/azure-skills",
+    "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "logo": "./assets/azure-logo.png"
+  }
+}

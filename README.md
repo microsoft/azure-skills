@@ -64,6 +64,10 @@ The Azure Skills Plugin is multi-harness. If you use [APM](https://github.com/mi
 apm install microsoft/azure-skills
 ```
 
+### Agents marketplace
+
+The agent-agnostic plugin catalog is [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json). Compatible hosts can add this repository as a marketplace and install plugins such as `azure@azure-skills`. Host-specific manifests (for example Claude Code and Codex) are also included; use the sections below for those install flows.
+
 ### GitHub Copilot CLI
 
 **Add the marketplace** (first time only):
