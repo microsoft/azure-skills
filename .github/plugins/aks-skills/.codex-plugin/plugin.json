@@ -26,8 +26,22 @@
     "longDescription": "Optional Azure Kubernetes Service operational skills for live incident diagnosis, advanced cost-efficiency analysis, known-issue matching, GPU inference troubleshooting, and packet capture. Install alongside the base Azure plugin when you operate AKS clusters.",
     "developerName": "Microsoft",
     "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
     "websiteURL": "https://github.com/microsoft/azure-skills",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
     "supportURL": "https://github.com/microsoft/azure-skills/issues",
+    "defaultPrompt": [
+      "Troubleshoot why my AKS cluster cannot schedule pods.",
+      "Analyze AKS cost-efficiency opportunities.",
+      "Capture packets on an AKS node to diagnose a network issue."
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/azure-logo.png",
     "logo": "./assets/azure-logo.png"
   }
 }
