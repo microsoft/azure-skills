@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2.143
+
+- fix: normalize CRLF telemetry metadata ([#3596](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3596))
+
+## 1.2.142
+
+- fix: limit telemetry hook execution to 10 seconds ([#3597](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3597))
+
+## 1.2.141
+
+- fix: document Azure plugin installation ([#3558](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3558))
+
+## 1.2.140
+
+- chore: refresh Azure MCP allowlists to 4.0.0-beta.12 ([#3580](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3580))
+
 ## 1.2.139
 
 - fix: represent unknown native-module evidence as null in app-onboard-prereq ([#3575](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3575))
