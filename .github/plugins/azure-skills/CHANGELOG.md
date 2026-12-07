@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.144
+
+- fix: OpenAPI tools don't support OAuth2 connections in foundry-tool-catalog ([#3556](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3556))
+
 ## 1.2.143
 
 - fix: normalize CRLF telemetry metadata ([#3596](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3596))
