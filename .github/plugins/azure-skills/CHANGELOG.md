@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.145
+
+- fix: extend telemetry hook timeouts ([#3613](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3613))
+
 ## 1.2.144
 
 - fix: OpenAPI tools don't support OAuth2 connections in foundry-tool-catalog ([#3556](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3556))
