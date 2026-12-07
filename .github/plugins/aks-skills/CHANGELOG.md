@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.24
+
+- fix: extend telemetry hook timeouts ([#3613](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3613))
+
 ## 1.0.23
 
 - fix: normalize CRLF telemetry metadata ([#3596](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3596))
