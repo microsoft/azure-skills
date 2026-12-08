@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.146
+
+- feat: consolidate Azure App Service deployment skills ([#3549](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3549))
+
 ## 1.2.145
 
 - fix: extend telemetry hook timeouts ([#3613](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3613))
