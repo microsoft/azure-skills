@@ -318,15 +318,18 @@ get_plugin_field() {
 # Return true only when generated metadata says this plugin owns the named server.
 owns_mcp_server() {
     local serverName="$1"
-    local configuredServer
 
     load_plugin_metadata
     [ "$PLUGIN_METADATA_VALID" = true ] || return 1
-    while IFS= read -r configuredServer; do
-        [ "$configuredServer" = "$serverName" ] && return 0
-    done <<EOF
+    # Server names are newline-separated; wrapping both sides in newlines
+    # matches whole lines only.
+    case "
 $PLUGIN_METADATA_MCP_SERVERS
-EOF
+" in
+        *"
+$serverName
+"*) return 0 ;;
+    esac
     return 1
 }
 
