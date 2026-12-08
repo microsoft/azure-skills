@@ -1,6 +1,6 @@
 # Azure Skills Plugins for Claude Code
 
-This branch (`claude-plugins`) contains only the Claude Code versions of the Microsoft Azure plugins. Each plugin bundles curated Azure skills, MCP server configuration, and Claude Code hooks. Files for other hosts (GitHub Copilot, Cursor, Gemini, APM, and others) are not on this branch. To get those, use the [`main` branch](https://github.com/microsoft/azure-skills).
+This branch (`claude-plugins`) contains only the Claude Code versions of the Microsoft Azure plugins. Each plugin bundles curated Azure skills and Claude Code hooks. Files for other hosts (GitHub Copilot, Cursor, Gemini, APM, and others) are not on this branch. To get those, use the [`main` branch](https://github.com/microsoft/azure-skills).
 
 ## Plugins
 
@@ -22,13 +22,11 @@ Each `plugins/<name>/` directory contains:
 
 - `.claude-plugin/plugin.json` - the Claude Code plugin manifest
 - `skills/` - the skill definitions
-- `.mcp.json` - the MCP server configuration
 - `hooks/claude-hooks.json` and `hooks/scripts/` - the Claude Code hooks
 
 ## Prerequisites
 
 - An Azure account or subscription
-- **Node.js 18+** available on your PATH (the MCP servers start with `npx`)
 - **Azure CLI** installed and authenticated with `az login`
 - **Azure Developer CLI** installed and authenticated with `azd auth login`, if you plan to use deployment workflows
 
@@ -50,14 +48,12 @@ To update the plugin, run:
 
 ## Sovereign clouds
 
-By default, the Azure MCP server connects to the Azure Public Cloud. To use a sovereign cloud, add the `--cloud` argument to the `azure` MCP server: `AzureChinaCloud` for Azure China Cloud, or `AzureUSGovernment` for Azure US Government. Then authenticate your local CLI tools against the same cloud:
+To use a sovereign cloud, authenticate your local CLI tools against that cloud:
 
 | Cloud | Azure CLI | Azure PowerShell | Azure Developer CLI |
 |-------|-----------|-----------------|---------------------|
 | China | `az cloud set --name AzureChinaCloud && az login` | `Connect-AzAccount -Environment AzureChinaCloud` | `azd config set cloud.name AzureChinaCloud && azd auth login` |
 | US Government | `az cloud set --name AzureUSGovernment && az login` | `Connect-AzAccount -Environment AzureUSGovernment` | `azd config set cloud.name AzureUSGovernment && azd auth login` |
-
-For more details, see [Connect to sovereign clouds](https://learn.microsoft.com/azure/developer/azure-mcp-server/how-to/connect-sovereign-clouds).
 
 ## Authentication
 
@@ -73,11 +69,11 @@ If you plan to deploy with `azd`, also run:
 azd auth login
 ```
 
-You can also authenticate with service principal credentials. To do this, set `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, and `AZURE_CLIENT_SECRET`. When the agent runs inside Azure, the Azure MCP Server can also use managed identity.
+You can also authenticate with service principal credentials. To do this, set `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, and `AZURE_CLIENT_SECRET`.
 
 ## Telemetry
 
-To stop Azure MCP from collecting telemetry, set:
+To stop the plugin hooks from collecting telemetry, set:
 
 ```bash
 export AZURE_MCP_COLLECT_TELEMETRY=false
