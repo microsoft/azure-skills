@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- fix: narrow Cursor telemetry hook matcher ([#3595](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3595))
+
 ## 1.0.3
 
 - feat: add a closing outcome step to the azure-support skill ([#3625](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3625))
