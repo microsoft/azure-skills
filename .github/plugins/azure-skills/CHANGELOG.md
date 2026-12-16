@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.152
+
+- fix: restore Node dispatcher for Cursor telemetry hooks ([#3631](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3631))
+
 ## 1.2.151
 
 - fix: prevent shell injection in microsoft-foundry eval generate guidance ([#3605](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3605))
