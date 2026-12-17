@@ -1,4 +1,8 @@
 version: 2
+registries:
+  microsoft-package-feed:
+    type: npm-registry
+    url: https://packagefeedproxy.microsoft.io/npm/
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
