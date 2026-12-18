@@ -1,6 +1,6 @@
 # LangChain and LangGraph Hosting
 
-Use this guidance when creating, migrating, or re-hosting a LangChain or LangGraph agent on Foundry.
+Use this guidance when creating, migrating, or re-hosting a Python LangChain or LangGraph agent on Foundry (Python only).
 
 ## Design Intent
 
@@ -51,13 +51,17 @@ Samples provide hosting patterns only. Use their manifests, adapters, protocol w
 
 ## Zero-code migration
 
+For a configuration-only re-host, preserve the existing application source and tracing setup. Keep the service-level Azure Monitor env var below, and apply `enable_auto_tracing()` or other application-level tracing edits in [Model wiring and tracing](#model-wiring-and-tracing) only when explicitly requested.
+
 In the service's `project` directory, add or reuse `langgraph.json` and bind the existing graph or factory:
 
 ```json
 {"dependencies": ["."], "graphs": {"agent": "./main.py:graph"}}
 ```
 
-Add `langchain-azure-ai[hosting,opentelemetry]>=1.2.9` to the existing `pyproject.toml` or `requirements.txt`. Add a small deployment launcher, `foundry_host.py`, next to `langgraph.json` without changing the graph code:
+For an existing app, ensure `pyproject.toml` or `requirements.txt` declares `langchain-azure-ai[hosting,opentelemetry]>=1.2.9` (updating an existing `langchain-azure-ai` entry in place to add missing extras or raise the floor while preserving already-compatible bounds and other extras, and keeping both extras even when leaving application tracing unchanged). Keep an existing `langchain-azure-ai` declaration unchanged only for a newly scaffolded official sample with the sample's `uv.lock`.
+
+Add a small deployment launcher, `foundry_host.py`, next to `langgraph.json` without changing the graph code:
 
 ```python
 from langchain_azure_ai.agents.hosting.run import main
@@ -124,7 +128,7 @@ model = ChatOpenAI(
 )
 ```
 
-When monitoring is enabled, call `enable_auto_tracing()` from `langchain_azure_ai.callbacks.tracers` inside the graph factory and set `OTEL_AUTO_CONFIGURE_AZURE_MONITOR: "true"` in the service `env` as above.
+When monitoring is enabled and the project includes `langchain-azure-ai[opentelemetry]`, call `enable_auto_tracing()` from `langchain_azure_ai.callbacks.tracers` inside the graph factory and set `OTEL_AUTO_CONFIGURE_AZURE_MONITOR: "true"` in the service `env` as above (for a newly scaffolded official sample whose locked dependencies omit `opentelemetry`, keep its default tracing setup unchanged).
 
 - **OpenAI Responses correlation:** For `ChatOpenAI` with a Responses-capable endpoint, use `use_responses_api=True` and `output_version="responses/v1"` for spans with `gen_ai.response.id`. Confirm any change to existing model calling, then verify correlation in the portal after a smoke invocation.
 - **Other model clients:** Do not apply these flags to clients such as `ChatAnthropic` or require an OpenAI response ID to verify their spans. Preserve their API wiring and verify available provider spans against the smoke invocation's trace in Application Insights.
