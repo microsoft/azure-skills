@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.26
+
+- eval: load built plugins in Copilot SDK runs ([#3645](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3645))
+
 ## 1.0.25
 
 - chore: refresh Azure MCP allowlists to 4.0.0-beta.14 ([#3599](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3599))

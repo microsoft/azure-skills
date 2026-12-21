@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "azure-device-provisioning",
   "description": "Azure IoT Device Provisioning Service capabilities for device lifecycle workflows, including onboarding validation, enrollment readiness, and fleet assessment.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Microsoft",
     "url": "https://www.microsoft.com"
