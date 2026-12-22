@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.27
+
+- feat(azure-advisor): support multi-resource actionability ([#3650](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3650))
+
 ## 1.0.26
 
 - eval: load built plugins in Copilot SDK runs ([#3645](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3645))
