@@ -5,7 +5,7 @@ Use Azure Advisor recommendations to understand optimization opportunities, iden
 This plugin includes:
 
 - `azure-advisor` for recommendation discovery, summaries, affected resources, metadata, service retirements, and lifecycle updates.
-- `azure-advisor-actionability` for one-recommendation remediation, followed by resource-specific command placeholder resolution. When Advisor returns no usable remediation, it falls back to relevant public Microsoft Learn documentation. Responses identify whether guidance comes from Advisor or Microsoft Learn and cite documentation used for the fallback.
+- `azure-advisor-actionability` for one-recommendation remediation across one or more selected resources, with a single remediation lookup followed by independent per-resource command placeholder resolution. Script requests honor the requested Azure CLI or PowerShell language. When Advisor returns no usable remediation, it falls back to relevant public Microsoft Learn documentation. Responses identify whether guidance comes from Advisor or Microsoft Learn and cite documentation used for the fallback.
 - `azure-advisor-cost-optimization` for scope resolution, `Cost` / `IdleResources` discovery, prioritized opportunities, full retail USD savings reports, historical/lifecycle reporting, confirmed state changes, and explicitly selected remediation handoffs. Known subscription or Service Group names/IDs pass directly to the existing Advisor tools. All-accessible subscriptions are enumerated and grouped by tenant; no separate scope skill or SG-discovery tool is needed. Capped resource lists are never treated as complete totals.
 
 Generic Cost and other Advisor categories remain on `azure-advisor`. Cost reports explicitly show
