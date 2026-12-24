@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.157
+
+- fix: harden upgrade_bom XML parsing and require grader approval ([#3665](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3665))
+
+## 1.2.156
+
+- fix: pass Foundry capacity ranking inputs as data ([#3663](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3663))
+
+## 1.2.155
+
+- fix: update Azure SQL deployment scripts ([#3652](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3652))
+
 ## 1.2.154
 
 - fix: align LangGraph hosting tracing and dependency guidance in microsoft-foundry ([#3642](https://github.com/microsoft/GitHub-Copilot-for-Azure/pull/3642))
